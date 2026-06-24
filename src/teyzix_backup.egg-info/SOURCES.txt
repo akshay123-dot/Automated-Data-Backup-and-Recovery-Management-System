@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/teyzix_backup/__init__.py
+src/teyzix_backup/__main__.py
+src/teyzix_backup/backup_manager.py
+src/teyzix_backup/cli.py
+src/teyzix_backup/config.py
+src/teyzix_backup/db.py
+src/teyzix_backup/logger.py
+src/teyzix_backup/scheduler.py
+src/teyzix_backup.egg-info/PKG-INFO
+src/teyzix_backup.egg-info/SOURCES.txt
+src/teyzix_backup.egg-info/dependency_links.txt
+src/teyzix_backup.egg-info/entry_points.txt
+src/teyzix_backup.egg-info/top_level.txt

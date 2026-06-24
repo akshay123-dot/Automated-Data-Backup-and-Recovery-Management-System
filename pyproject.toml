@@ -1,0 +1,11 @@
+[project]
+name = "teyzix-backup"
+version = "0.1.0"
+description = "Automated Data Backup & Recovery Management System"
+authors = [{name = "Intern", email = "intern@example.com"}]
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+[project.scripts]
+teyzix-backup = "teyzix_backup.cli:main"
